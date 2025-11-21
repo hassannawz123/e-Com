@@ -1,0 +1,27 @@
+.mainsec-heading {
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: #333;
+  text-align: center;
+  padding-top: 3rem;
+}
+.mainsec-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4rem;
+  justify-content: center;
+  padding: 1rem;
+}
+.search-Bar {
+  margin: 2rem 2rem 1rem;
+}
+.search-Bar {
+  padding: 1rem;
+  font-size: 1rem;
+  border: 2px solid black;
+}
+.search-Bar::placeholder {
+  font-size: 1.1rem;
+}
